@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write one single-sentence product review of being human, star-rated."""
+"""Write one single-sentence product review of being human, star-rated.
+
+Concrete everyday costs (sleep, food, passwords, coffee) escalate to the
+refund punchline; 20 words, closing with two of five stars.
+"""
 import os
 from pathlib import Path
 
